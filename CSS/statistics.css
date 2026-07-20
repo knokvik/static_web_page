@@ -78,33 +78,45 @@ body {
 }
 
 .stats-content-box {
-    background: #28002B;
-    border-radius: 14px;
-    padding: 30px;
+    padding: 0;
     margin-top: 25px;
     margin-bottom: 40px;
-    border: 1px solid rgba(255, 255, 255, .05);
+    background: transparent;
+    border: none;
 }
 
 .stats-page-title {
-    font-size: 28px;
-    font-weight: 700;
+    font-size: 32px;
+    font-weight: 800;
     color: white;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
+}
+
+.stat-card-box {
+    background: #240026;
+    border-radius: 16px;
+    padding: 24px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    height: 100%;
+}
+
+.stat-card-col {
+    flex: 0 0 340px;
+    width: 340px;
 }
 
 .stat-column-header {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 700;
     color: white;
-    border-bottom: 1px solid rgba(255, 255, 255, .08);
-    padding-bottom: 15px;
-    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 16px;
+    margin-bottom: 12px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     text-decoration: none;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .stat-column-header:hover {
@@ -112,8 +124,9 @@ body {
 }
 
 .stat-column-header i {
-    color: #b8a6c9;
-    transition: .3s;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
 }
 
 .stat-column-header:hover i {
@@ -123,8 +136,8 @@ body {
 .player-stat-row {
     display: flex;
     align-items: center;
-    padding: 14px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .player-stat-row:last-child {
@@ -132,23 +145,23 @@ body {
 }
 
 .player-rank {
-    width: 35px;
-    font-size: 18px;
+    width: 30px;
+    font-size: 16px;
     font-weight: 700;
     color: white;
 }
 
 .player-avatar-container {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    margin-right: 15px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    margin-right: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg,
-            #9f3fff,
-            #3ca9ff);
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #37003c;
 }
 
 .player-avatar-svg {
@@ -160,31 +173,39 @@ body {
 .player-avatar {
     width: 100%;
     height: 100%;
-    border-radius: 50%;
+    border-radius: 12px;
     object-fit: cover;
 }
 
 .player-details {
     flex: 1;
+    min-width: 0;
 }
 
 .player-name {
     margin: 0;
     color: white;
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .player-club {
     margin: 0;
-    color: #b8a6c9;
+    color: rgba(255, 255, 255, 0.7);
     font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
 }
 
 .stat-value {
     font-size: 20px;
-    font-weight: 700;
+    font-weight: 800;
     color: white;
+    margin-left: 10px;
 }
 
 @media(max-width:768px) {
